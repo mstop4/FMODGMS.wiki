@@ -14,6 +14,7 @@ __FMODGMS library__
 __FMODGMS Test Program__
 
 - Added MIDI demo to Windows build. Demo would crash in Linux if no MIDI synth were found on the system.
+
 v.0.4
 -------
 
