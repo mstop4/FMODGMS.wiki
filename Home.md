@@ -3,6 +3,25 @@ Welcome to the FMODGMS wiki!
 Changelog
 ---------
 
+v.0.5.0
+-------
+
+__FMODGMS library__
+
+- Added preliminary FFT DSP and spectrum analysis support.
+- Added the following functions:
+ - FMODGMS_Sys_Get_SampleRate
+ - FMODGMS_FFT_Set_WindowSize (buggy)
+ - FMODGMS_FFT_Get_DominantFrequency
+ - FMODGMS_FFT_Get_BinValue
+ - FMODGMS_FFT_Get_NumBins
+- Minor fixes to the error-handling in some functions
+
+__FMODGMS Test Program__
+
+- Added dominant frequency indicator
+- Added spectrum visualizer
+
 v.0.4.1
 -------
 
@@ -15,7 +34,7 @@ __FMODGMS Test Program__
 
 - Added MIDI demo to Windows build. Demo would crash in Linux if no MIDI synth were found on the system.
 
-v.0.4
+v.0.4.0
 -------
 
 __FMODGMS library__
