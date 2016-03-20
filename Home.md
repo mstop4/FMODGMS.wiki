@@ -68,5 +68,5 @@ v.0.3.2
 v.0.3.1
 --------
 
-- First release
+- First test release
 
