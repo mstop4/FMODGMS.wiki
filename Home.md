@@ -6,8 +6,13 @@ Changelog
 v.0.5.0
 -------
 
+__FMODGMS Test Program (1.3.1)__
+
+- Windows: MIDI demo now properly loops
+
 __FMODGMS library__
 
+- Built with FMOD Studio 1.08.00
 - Added preliminary FFT DSP and spectrum analysis support.
 - Added the following functions:
  - FMODGMS_Sys_Get_SampleRate
@@ -17,7 +22,7 @@ __FMODGMS library__
  - FMODGMS_FFT_Get_NumBins
 - Minor fixes to the error-handling in some functions
 
-__FMODGMS Test Program__
+__FMODGMS Test Program (1.3.0)__
 
 - Added dominant frequency indicator
 - Added spectrum visualizer
@@ -30,7 +35,7 @@ __FMODGMS library__
 - Improved FMODGMS_Sys_Close
 - Minor Fixes
 
-__FMODGMS Test Program__
+__FMODGMS Test Program (1.2.1)__
 
 - Added MIDI demo to Windows build. Demo would crash in Linux if no MIDI synth were found on the system.
 
@@ -52,7 +57,7 @@ __FMODGMS library__
  - FMODGMS_Chan_Get_Pitch
 - Some minor optimizations
 
-__FMODGMS Test Program__
+__FMODGMS Test Program (1.2.0)__
 
 - Added functions to manipulate volume, frequency and pitch
 - Added MP3 demo with custom loop points. (Represents a more typical use case than the OGG demo.)
