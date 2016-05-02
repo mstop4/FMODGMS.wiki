@@ -3,6 +3,11 @@ Welcome to the FMODGMS wiki!
 Changelog
 ---------
 
+v.0.5.1
+-------
+
+- FMOD Studio version: 1.08.02
+
 v.0.5.0
 -------
 
