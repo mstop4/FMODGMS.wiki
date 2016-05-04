@@ -2,8 +2,6 @@ Welcome to the FMODGMS wiki!
 
 ### How to get a game using FMODGMS running on Ubuntu
 
-(work in progress)
-
 1) Open up the Terminal and install *OpenAL*:
 
     sudo apt-get install libopenal1
