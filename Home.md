@@ -6,7 +6,7 @@ Welcome to the FMODGMS wiki!
 
     sudo apt-get install libopenal1
 
-This is required to run any game made with *GameMaker:Studio*. Currently, there is no way to disable *OpenAL* in favour of using *FMOD Studio*.
+This is required to run any game made with *GameMaker:Studio*. Currently, there is no way to disable *OpenAL* in favour of using *FMOD Studio* just by itself.
 
 2) Download *FMOD Studio* Programmer’s API and Low Level Programmer API 1.08 for Linux from the [FMOD website](http://www.fmod.org/download/). Extract the contents of the tar file to a folder.
 
