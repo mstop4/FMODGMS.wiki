@@ -1,3 +1,20 @@
+v.0.6.0
+-------
+
+__FMODGMS library__
+
+- FMOD Studio version: 1.08.04
+- Added follow tag functions:
+    - FMODGMS_Snd_Get_TagTypeFromIndex
+    - FMODGMS_Snd_Get_TagDataTypeFromIndex
+    - FMODGMS_Snd_Get_TagRealFromIndex
+    - FMODGMS_Snd_Get_TagStringFromIndex
+    - FMODGMS_Snd_Get_TagTypeFromName
+    - FMODGMS_Snd_Get_TagDataTypeFromName
+    - FMODGMS_Snd_Get_TagRealFromName
+    - FMODGMS_Snd_Get_TagStringFromName
+- Modified some output strings in FMODGMS_Snd_Get_Type for added clarity
+
 v.0.5.1
 -------
 
