@@ -1,3 +1,11 @@
+v.0.6.0.1
+---------
+
+__FMODGMS Test Program (1.3.5)__
+
+- Added tag extraction demo
+- Other minor changes to the UI
+
 v.0.6.0
 -------
 
