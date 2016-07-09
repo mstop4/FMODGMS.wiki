@@ -1,4 +1,4 @@
-**Work in progress**
+**(Work in progress)**
 
 System Functions
 -----
@@ -54,45 +54,117 @@ Loads a sound and indexes it in the sound list.
 real **FMODGMS_Snd_LoadStream**(string *filename*)  
 Loads a sound to a stream and indexes it in sound list.
 
-real **FMODGMS_Snd_Unload**(real index)  
-real **FMODGMS_Snd_PlaySound**(real index,real channel)  
-real **FMODGMS_Snd_Set_LoopMode**(real index,real modem,real times)  
-real **FMODGMS_Snd_Set_LoopPoints**(real index,real start,real end)  
-real **FMODGMS_Snd_Get_LoopPoints**(real index,real which)  
-real **FMODGMS_Snd_Get_NumTags**(real index)  
+real **FMODGMS_Snd_Unload**(real *index*)  
+Unload a sound and removes it from the sound list.
 
-string **FMODGMS_Snd_Get_TagName**(real soundIndex,real tagIndex)  
-string **FMODGMS_Snd_Get_TagTypeFromIndex**(real soundIndex,real tagIndex)  
-string **FMODGMS_Snd_Get_TagDataTypeFromIndex**(real soundIndex,real tagIndex)  
-real **FMODGMS_Snd_Get_TagRealFromIndex**(real soundIndex,real tagIndex)  
-string **FMODGMS_Snd_Get_TagStringFromIndex**(real soundIndex,real tagIndex)  
+real **FMODGMS_Snd_PlaySound**(real *index*,real *channel*)  
+Plays a sound on a given channel.
 
-string **FMODGMS_Snd_Get_TagTypeFromName**(real soundIndex, string tagName)  
-string **FMODGMS_Snd_Get_TagDataTypeFromName**(real soundIndex, string tagName)  
-real **FMODGMS_Snd_Get_TagRealFromName**(real soundIndex, string tagName)  
-string **FMODGMS_Snd_Get_TagStringFromName**(real soundIndex, string tagName)  
+real **FMODGMS_Snd_Set_LoopMode**(real *index*,real *modem*,real *times*)  
+Set loop mode and count for a particular sound.
+
+real **FMODGMS_Snd_Set_LoopPoints**(real *index*,real *start*,real *end*)  
+Sets the loop points for a particular sound.
+
+real **FMODGMS_Snd_Get_LoopPoints**(real *index*,real *which*)  
+Gets the loop points for a particular sound.
 
 string **FMODGMS_Snd_Get_Type**(real index)  
+Returns the type of sound.
 
-// Channel Functions
+### Tag Functions
+
+real **FMODGMS_Snd_Get_NumTags**(real *index*)  
+Get number of tags in a sound.
+
+string **FMODGMS_Snd_Get_TagName**(real *soundIndex*,real *tagIndex*)  
+Get a tag name for a particular sound.
+
+string **FMODGMS_Snd_Get_TagTypeFromIndex**(real *soundIndex*,real *tagIndex*)  
+Get a tag's type from a given index.
+
+string **FMODGMS_Snd_Get_TagDataTypeFromIndex**(real *soundIndex*,real *tagIndex*)  
+Get a tag's data type from a given index.
+
+real **FMODGMS_Snd_Get_TagRealFromIndex**(real *soundIndex*,real *tagIndex*)  
+Get a tag's numerical value (int, float) from a given index.
+
+string **FMODGMS_Snd_Get_TagStringFromIndex**(real *soundIndex*,real *tagIndex*)  
+Get a tag's string value from a given index.
+
+string **FMODGMS_Snd_Get_TagTypeFromName**(real *soundIndex*,string *tagName*)  
+Get a tag's type from a given name.
+
+string **FMODGMS_Snd_Get_TagDataTypeFromName**(real *soundIndex*,string *tagName*)  
+Get a tag's data type from a given name.
+
+real **FMODGMS_Snd_Get_TagRealFromName**(real *soundIndex*,string *tagName*)  
+Get a tag's numerical value from a given name.
+
+string **FMODGMS_Snd_Get_TagStringFromName**(real *soundIndex*,string *tagName*)  
+Get a tag's string value from a given name.
+
+
+Channel Functions
+----
+
 real **FMODGMS_Chan_CreateChannel**()  
-real **FMODGMS_Chan_RemoveChannel**(real channel)  
-real **FMODGMS_Chan_PauseChannel**(real channel)  
-real **FMODGMS_Chan_ResumeChannel**(real channel)  
-real **FMODGMS_Chan_StopChannel**(real channel)  
-real **FMODGMS_Chan_Set_Position**(real channel,real pos)  
-real **FMODGMS_Chan_Set_Volume**(real channel,real vol)  
-real **FMODGMS_Chan_Set_Frequency**(real channel,real freq)  
-real **FMODGMS_Chan_Set_Pitch**(real channel,real pitch)  
-real **FMODGMS_Chan_Set_ModOrder**(real channel,real ord)  
-real **FMODGMS_Chan_Set_ModRow**(real channel,real row)  
-real **FMODGMS_Chan_Get_Position**(real channel)  
-real **FMODGMS_Chan_Get_Volume**(real channel)  
-real **FMODGMS_Chan_Get_Frequency**(real channel)  
-real **FMODGMS_Chan_Get_Pitch**(real channel)  
-real **FMODGMS_Chan_Get_ModOrder**(real channel)  
-real **FMODGMS_Chan_Get_ModPattern**(real channel)  
-real **FMODGMS_Chan_Get_ModRow**(real channel)  
+Creates a new channel.
 
-// Utility Functions
+real **FMODGMS_Chan_RemoveChannel**(real *channel*)  
+Deletes a channel.
+
+real **FMODGMS_Chan_PauseChannel**(real *channel*)  
+Pauses a channel.
+
+real **FMODGMS_Chan_ResumeChannel**(real *channel*)  
+Resumes a paused channel.
+
+real **FMODGMS_Chan_StopChannel**(real *channel*)  
+Stops a channel.
+
+real **FMODGMS_Chan_Set_Position**(real *channel*,real *pos*)  
+Sets the playing position of a channel.
+
+real **FMODGMS_Chan_Set_Volume**(real *channel*,real *vol*)  
+Sets the volume of a channel.
+
+real **FMODGMS_Chan_Set_Frequency**(real *channel*,real *freq*)  
+Sets playback frequency of a channel.
+
+real **FMODGMS_Chan_Set_Pitch**(real *channel*,real *pitch*)  
+Sets the pitch (frequency multiplier) of a channel.
+
+real **FMODGMS_Chan_Set_ModOrder**(real *channel*,real *ord*)  
+Sets the order position of a channel playing a module file.
+
+real **FMODGMS_Chan_Set_ModRow**(real *channel*,real *row*)  
+Sets the row position of a channel playing a moduile file.
+
+real **FMODGMS_Chan_Get_Position**(real *channel*)  
+Returns the current position of the sound being played on the channel.
+
+real **FMODGMS_Chan_Get_Volume**(real *channel*)  
+Returns the volume of a channel.
+
+real **FMODGMS_Chan_Get_Frequency**(real *channel*)  
+Returns the frequency the channel is being played at.
+
+real **FMODGMS_Chan_Get_Pitch**(real *channel*)  
+Returns the pitch (frequency multipler) of a channel.
+
+real **FMODGMS_Chan_Get_ModOrder**(real *channel*)  
+Returns current order of a module playing in a particular channel.
+ 
+real **FMODGMS_Chan_Get_ModPattern**(real *channel*)  
+Returns current pattern of a module playing in a particular channel.
+
+real **FMODGMS_Chan_Get_ModRow**(real *channel*)  
+Returns current row of a module playing in a particular channel.
+
+
+Utility Functions
+----
+
 string **FMODGMS_Util_GetErrorMessage**()  
+Relays FMOD error messages to GameMaker:Studio
