@@ -22,7 +22,7 @@ real **FMODGMS_Sys_Get_SampleRate**()
 Gets the playback sample rate.
 
 real **FMODGMS_Sys_Get_CPUUsage**()  
-Return total CPU usage.
+Returns total CPU usage.
 
 real **FMODGMS_Sys_Get_MaxSoundIndex**()  
 Returns the highest index in the sound list (number of sounds - 1).
@@ -34,7 +34,7 @@ FFT (Spectrum) Functions
 ----
 
 real **FMODGMS_FFT_Set_WindowSize**(real *size*)  
-Sets the FFT window size (winodw size = 2 * nyquist = 2 * number of bins). FMODGMS_FFT_Get_NumBins should be called after this function to ensure the game know what the new number of bins are. (NOTE: Doesn't work yet.)
+Sets the FFT window size (window size = 2 * nyquist = 2 * number of bins). FMODGMS_FFT_Get_NumBins should be called after this function to ensure the game know what the new number of bins are. (NOTE: Doesn't work yet.)
 
 real **FMODGMS_FFT_Get_DominantFrequency**()  
 Returns the domainant frequency.
