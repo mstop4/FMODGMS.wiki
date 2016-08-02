@@ -3,7 +3,9 @@ v.0.6.1
 
 __FMODGMS Library__
 
+- FMOD Studio API version used: 1.08.07
 - Added preliminary support for read UTF-16 encoded tags from audio files (e.g. most ID3v2 tags in MP3s). FMODGMS can currently only read a small subset of UTF-8 and UTF-16 characters, i.e. the ASCII subset.
+- build.sh in the source now uses clang++ instead of g++.
 
 __FMODGMS Test Program (1.4.0)__
 
