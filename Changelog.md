@@ -1,3 +1,16 @@
+v.0.6.1
+-------
+
+__FMODGMS Library__
+
+- Added preliminary support for read UTF-16 encoded tags from audio files (e.g. most ID3v2 tags in MP3s). FMODGMS can currently only read a small subset of UTF-8 and UTF-16 characters, i.e. the ASCII subset.
+
+__FMODGMS Test Program (1.4.0)__
+
+- Added ID3v2 tag reading example in MP3 demo.
+- Added Vorbis tag reading example in OGG demo.
+- Code optimizations to the GUI.
+
 v.0.6.0.1
 ---------
 
