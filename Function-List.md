@@ -63,8 +63,8 @@ Plays a sound on a given channel.
 real **FMODGMS_Snd_Set_LoopMode**(real *index*,real *modem*,real *times*)  
 Set loop mode and count for a particular sound.
 
-real **FMODGMS_Snd_Set_LoopPoints**(real *index*,real *startTimeinSamples*,real *endTimeinSamples*)  
-Sets the loop point positions in samples for a particular sound.
+real **FMODGMS_Snd_Set_LoopPoints**(real *index*,real *startTimeInSamples*,real *endTimeInSamples*)  
+Sets the loop point positions in samples for a particular sound. Can be used in conjuction with FMODGMS_Util_SecondsToSamples or FMODGMS_Util_BeatsToSamples for precise loop point control.
 
 real **FMODGMS_Snd_Get_LoopPoints**(real *index*,real *whichOne*)  
 Gets the loop point positions in samples for a particular sound. The argument *whichOne* selects which loop point position to return: 0 = start, 1 = end.
@@ -168,3 +168,15 @@ Utility Functions
 
 string **FMODGMS_Util_GetErrorMessage**()  
 Relays FMOD error messages to GameMaker:Studio
+
+real FMODGMS_Util_SecondsToSamples(real seconds, real samplingRate)
+Converts time measured in seconds to samples. Can be used in conjuction with FMODGMS_Snd_Set_LoopPoints for precise loop point control.
+
+real FMODGMS_Util_BeatsToSamples(real beats, real BPM, real samplingRate)
+Converts time measured in beats to samples, assuming a constant BPM. Can be used in conjuction with FMODGMS_Snd_Set_LoopPoints for precise loop point control.
+
+real FMODGMS_Util_SamplesToSeconds(real samples, real samplingRate)
+Converts time measured in samples to seconds.
+
+real FMODGMS_Util_SamplesToBeats(real samples, real BPM, real samplingRate)
+Converts time measured in samples to beats, assuming a constant BPM.
