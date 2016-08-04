@@ -67,7 +67,7 @@ real **FMODGMS_Snd_Set_LoopPoints**(real *index*,real *startTimeinSamples*,real 
 Sets the loop point positions in samples for a particular sound.
 
 real **FMODGMS_Snd_Get_LoopPoints**(real *index*,real *whichOne*)  
-Gets the loop point positions in samples for a particular sound.
+Gets the loop point positions in samples for a particular sound. The argument *whichOne* selects which loop point position to return: 0 = start, 1 = end.
 
 string **FMODGMS_Snd_Get_Type**(real index)  
 Returns the type of sound.
