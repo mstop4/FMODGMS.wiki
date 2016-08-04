@@ -66,10 +66,19 @@ Set loop mode and count for a particular sound.
 real **FMODGMS_Snd_Set_LoopPoints**(real *index*,real *startTimeInSamples*,real *endTimeInSamples*)  
 Sets the loop point positions in samples for a particular sound. Can be used in conjuction with FMODGMS_Util_SecondsToSamples or FMODGMS_Util_BeatsToSamples for precise loop point control.
 
+real **FMODGMS_Snd_Set_ModChannelVolume**(real *index*, real *modChannel*, real *vol*)
+Sets the channel volume of a module file.
+
 real **FMODGMS_Snd_Get_LoopPoints**(real *index*,real *whichOne*)  
 Gets the loop point positions in samples for a particular sound. The argument *whichOne* selects which loop point position to return: 0 = start, 1 = end.
 
-string **FMODGMS_Snd_Get_Type**(real index)  
+real **FMODGMS_Snd_Get_ModChannelVolume**(real *index*, real *modChannel*)
+Gets the channel volume of a module file.
+
+real **FMODGMS_Snd_Get_ModNumChannels**(real *index*)
+Gets the number of channels in a module file.
+
+string **FMODGMS_Snd_Get_Type**(real *index*)  
 Returns the type of sound.
 
 ### Tag Functions
