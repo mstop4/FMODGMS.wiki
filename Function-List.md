@@ -63,11 +63,11 @@ Plays a sound on a given channel.
 real **FMODGMS_Snd_Set_LoopMode**(real *index*,real *modem*,real *times*)  
 Set loop mode and count for a particular sound.
 
-real **FMODGMS_Snd_Set_LoopPoints**(real *index*,real *start*,real *end*)  
-Sets the loop points for a particular sound.
+real **FMODGMS_Snd_Set_LoopPoints**(real *index*,real *startTimeinSamples*,real *endTimeinSamples*)  
+Sets the loop point positions in samples for a particular sound.
 
-real **FMODGMS_Snd_Get_LoopPoints**(real *index*,real *which*)  
-Gets the loop points for a particular sound.
+real **FMODGMS_Snd_Get_LoopPoints**(real *index*,real *whichOne*)  
+Gets the loop point positions in samples for a particular sound.
 
 string **FMODGMS_Snd_Get_Type**(real index)  
 Returns the type of sound.
