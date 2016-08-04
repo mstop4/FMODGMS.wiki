@@ -169,14 +169,14 @@ Utility Functions
 string **FMODGMS_Util_GetErrorMessage**()  
 Relays FMOD error messages to GameMaker:Studio
 
-real FMODGMS_Util_SecondsToSamples(real seconds, real samplingRate)
+real **FMODGMS_Util_SecondsToSamples**(real *seconds*, real *samplingRate*)  
 Converts time measured in seconds to samples. Can be used in conjuction with FMODGMS_Snd_Set_LoopPoints for precise loop point control.
 
-real FMODGMS_Util_BeatsToSamples(real beats, real BPM, real samplingRate)
+real **FMODGMS_Util_BeatsToSamples**(real *beats*, real BPM, real *samplingRate*)  
 Converts time measured in beats to samples, assuming a constant BPM. Can be used in conjuction with FMODGMS_Snd_Set_LoopPoints for precise loop point control.
 
-real FMODGMS_Util_SamplesToSeconds(real samples, real samplingRate)
+real **FMODGMS_Util_SamplesToSeconds**(real *samples*, real *samplingRate*)  
 Converts time measured in samples to seconds.
 
-real FMODGMS_Util_SamplesToBeats(real samples, real BPM, real samplingRate)
+real **FMODGMS_Util_SamplesToBeats**(real *samples*, real BPM, real *samplingRate*)  
 Converts time measured in samples to beats, assuming a constant BPM.
