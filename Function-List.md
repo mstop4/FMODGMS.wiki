@@ -1,5 +1,14 @@
 **(Work in progress)**
 
+Macros
+------
+
+**FMODGMS_LOOPPOINT_START**  
+Starting loop point. See **FMODGMS_Snd_Get_LoopPoints**.
+
+**FMODGMS_LOOPPOINT_END**  
+End loop point. See **FMODGMS_Snd_Get_LoopPoints**.
+
 System Functions
 -----
 
@@ -70,7 +79,10 @@ real **FMODGMS_Snd_Set_ModChannelVolume**(real *index*, real *modChannel*, real 
 Sets the channel volume of a module file.
 
 real **FMODGMS_Snd_Get_LoopPoints**(real *index*,real *whichOne*)  
-Gets the loop point positions in samples for a particular sound. The argument *whichOne* selects which loop point position to return: 0 = start, 1 = end.
+Gets the loop point positions in samples for a particular sound. The argument *whichOne* selects which loop point position to return. Use **FMODGMS_LOOPPOINT_START** for the starting loop point and **FMODGMS_LOOPPOINT_END** for the end loop point.
+
+real **FMODGMS_Snd_Get_Length**(real *index*)  
+Gets the length of an audio file in PCM samples.
 
 real **FMODGMS_Snd_Get_ModChannelVolume**(real *index*, real *modChannel*)  
 Gets the channel volume of a module file.
@@ -179,10 +191,10 @@ string **FMODGMS_Util_GetErrorMessage**()
 Relays FMOD error messages to GameMaker:Studio
 
 real **FMODGMS_Util_SecondsToSamples**(real *seconds*, real *samplingRate*)  
-Converts time measured in seconds to samples. Can be used in conjuction with FMODGMS_Snd_Set_LoopPoints for precise loop point control.
+Converts time measured in seconds to samples. Can be used in conjunction with FMODGMS_Snd_Set_LoopPoints for precise loop point control.
 
 real **FMODGMS_Util_BeatsToSamples**(real *beats*, real BPM, real *samplingRate*)  
-Converts time measured in beats to samples, assuming a constant BPM. Can be used in conjuction with FMODGMS_Snd_Set_LoopPoints for precise loop point control.
+Converts time measured in beats to samples, assuming a constant BPM. Can be used in conjunction with FMODGMS_Snd_Set_LoopPoints for precise loop point control.
 
 real **FMODGMS_Util_SamplesToSeconds**(real *samples*, real *samplingRate*)  
 Converts time measured in samples to seconds.
