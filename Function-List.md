@@ -69,8 +69,8 @@ Unload a sound and removes it from the sound list.
 real **FMODGMS_Snd_PlaySound**(real *index*,real *channel*)  
 Plays a sound on a given channel.
 
-real **FMODGMS_Snd_Set_LoopMode**(real *index*,real *modem*,real *times*)  
-Set loop mode and count for a particular sound.
+real **FMODGMS_Snd_Set_LoopMode**(real *index*,real *mode*,real *times*)  
+Set loop mode and count for a particular sound. (0 = Off, 1 = Normal. 2 = Bidirectional)
 
 real **FMODGMS_Snd_Set_LoopPoints**(real *index*,real *startTimeInSamples*,real *endTimeInSamples*)  
 Sets the loop point positions in samples for a particular sound. Can be used in conjuction with FMODGMS_Util_SecondsToSamples or FMODGMS_Util_BeatsToSamples for precise loop point control.
