@@ -1,8 +1,37 @@
-(**NOTE:** This page is a work-in-progress.)
+### Using metadata functions (sound type, tag type, tag data type), going from pre-v.0.7.0 to v.0.7.0
 
-### 64-bit Linux: FMOGMS fails to compile / FMODGMS Test Program doesn't play any sounds
+Before v.0.7.0, using one of the metadata functions would return a string describing the audio format for that particular sound or the tag format for one of its tags. For example, the following code: 
 
-Try installing following 2 packages:
+*Create Event*
 
-* gcc-multilib
-* g++-multilib
+    snd_index = FMODGMS_Snd_LoadSound("boop.ogg");
+
+*Draw Event*
+
+    snd_type = FMODGMS_Snd_Get_Type(snd_index);
+    draw_text(0,0,snd_type);
+
+Would draw this in the game window:
+
+    OGG - Ogg Vorbis
+
+This was a bit cumbersome if you wanted to, for example, analyze the metadata using iterated values. In v.0.7.0+, the same code would return an error since FMODGMS_Snd_Get_Type no longer returns a string, but a double (real). If we modify our Draw Event code so that we can draw the new value of snd_type:
+
+    var snd_type = FMODGMS_Snd_Get_Type(snd_index);
+    draw_text(0,0,string(snd_type));
+
+We would get this on screen:
+
+    10
+
+This is the value of the macro FMODGMS_SOUND_TYPE_OGGVORBIS, which is the equivalent to the value of FMOD_SOUND_TYPE_OGGVORBIS used by FMOD studio internally.
+
+To get the old string description back, we must pass the value returned by FMODGMS_Snd_Get_Type into a new function, FMODGMS_Snd_TypeToString:
+
+    var snd_type = FMODGMS_Snd_Get_Type(snd_index);
+    var snd_name = FMODGMS_Snd_TypeToString(snd_type); 
+    draw_text(0,0,snd_name);
+
+This will yield:
+
+    OGG - Ogg Vorbis
