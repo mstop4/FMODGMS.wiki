@@ -1,3 +1,56 @@
+v.0.7.0 (beta, Windows only)
+--------------
+
+__FMODGMS Library__
+
+- FMOD Studio API version: 1.08.11
+- Improved casting of doubles to integers.
+- The following functions no longer return strings. Instead, they now return doubles so that they can be easily  enumerated in GML code:
+
+    - FMODGMS_Snd_Get_Type
+    - FMODGMS_Snd_Get_TagTypeFromIndex
+    - FMODGMS_Snd_Get_TagTypeFromName
+    - FMODGMS_Snd_Get_TagDataTypeFromIndex
+    - FMODGMS_Snd_Get_TagDataTypeFromName
+
+- Added the following GML macros corresponding to the above function changes. These macros are the equivalents of the values in FMOD's FMOD_SOUND_TYPE, FMOD_TAGTYPE, and FMOD_TAGDATATYPE enumerated types:
+
+|Sound Type|Tag Type|Tag Data Type|
+|----------|--------|-------------|
+|FMODGMS_SOUND_TYPE_UNKNOWN|FMODGMS_TAGTYPE_UNKNOWN|FMODGMS_TAGDATATYPE_BINARY
+|FMODGMS_SOUND_TYPE_AIFF|FMODGMS_TAGTYPE_ID3V1|FMODGMS_TAGDATATYPE_INT
+|FMODGMS_SOUND_TYPE_ASF|FMODGMS_TAGTYPE_ID3V2|FMODGMS_TAGDATATYPE_FLOAT
+|FMODGMS_SOUND_TYPE_DLS|FMODGMS_TAGTYPE_VORBISCOMMENT|FMODGMS_TAGDATATYPE_STRING
+|FMODGMS_SOUND_TYPE_FLAC|FMODGMS_TAGTYPE_SHOUTCAST|FMODGMS_TAGDATATYPE_STRING_UTF16
+|FMODGMS_SOUND_TYPE_FSB|FMODGMS_TAGTYPE_ICECAST|FMODGMS_TAGDATATYPE_STRING_UTF16BE
+|FMODGMS_SOUND_TYPE_IT|FMODGMS_TAGTYPE_ASF|FMODGMS_TAGDATATYPE_STRING_UTF8
+|FMODGMS_SOUND_TYPE_MIDI|FMODGMS_TAGTYPE_MIDI|FMODGMS_TAGDATATYPE_CDTOC
+|FMODGMS_SOUND_TYPE_MOD|FMODGMS_TAGTYPE_PLAYLIST|FMODGMS_TAGDATATYPE_MAX
+|FMODGMS_SOUND_TYPE_MPEG|FMODGMS_TAGTYPE_FMOD
+|FMODGMS_SOUND_TYPE_OGGVORBIS|FMODGMS_TAGTYPE_USER
+|FMODGMS_SOUND_TYPE_PLAYLIST|FMODGMS_TAGTYPE_MAX
+|FMODGMS_SOUND_TYPE_RAW|
+|FMODGMS_SOUND_TYPE_S3M|
+|FMODGMS_SOUND_TYPE_USER|
+|FMODGMS_SOUND_TYPE_WAV|
+|FMODGMS_SOUND_TYPE_XM|
+|FMODGMS_SOUND_TYPE_XMA|
+|FMODGMS_SOUND_TYPE_AUDIOQUEUE|
+|FMODGMS_SOUND_TYPE_AT9|
+|FMODGMS_SOUND_TYPE_VORBIS|
+|FMODGMS_SOUND_TYPE_MEDIA_FOUNDATION|
+|FMODGMS_SOUND_TYPE_MEDIACODEC|
+|FMODGMS_SOUND_TYPE_FADPCM|
+|FMODGMS_SOUND_TYPE_MAX|
+
+- Added the following functions which translate the enumerated macro values into the string descriptions from before v.0.7.0:
+
+    - FMODGMS_Snd_TypeToString
+    - FMODGMS_Snd_TagTypeToString
+    - FMODGMS_Snd_TagDataTypeToString
+
+For more information on how to transition between the pre-0.7.0 versions of these functions to the current versions, refer to the [Troubleshooting](../../wiki/Troubleshooting) page.
+
 v.0.6.1
 -------
 
