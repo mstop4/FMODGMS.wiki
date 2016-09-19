@@ -49,7 +49,7 @@ __FMODGMS Library__
     - FMODGMS_Snd_TagTypeToString
     - FMODGMS_Snd_TagDataTypeToString
 
-For more information on how to transition between the pre-0.7.0 versions of these functions to the current versions, refer to the [Troubleshooting](../../wiki/Troubleshooting) page.
+For more information on how to transition between the pre-0.7.0 versions of these functions to the current versions, refer to the [Troubleshooting](../Troubleshooting) page.
 
 v.0.6.1
 -------
