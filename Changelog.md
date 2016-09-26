@@ -1,4 +1,11 @@
-v.0.7.0 (beta, Windows only)
+v.0.7.0.1 (beta - Windows, Linux)
+--------------
+
+__FMODGMS Library__
+
+- Added bounds checking for FMODGMS_Snd_Set_LoopMode and FMODGMS_Snd_Set_LoopPoints
+
+v.0.7.0 (beta - Windows, Linux)
 --------------
 
 __FMODGMS Library__
