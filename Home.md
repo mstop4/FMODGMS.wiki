@@ -20,4 +20,4 @@ This is required to run any game made with *GameMaker:Studio*. Currently, there 
     LD_LIBRARY_PATH=/usr/local/lib
     export LD_LIBRARY_PATH
 
-5) Run the game to verify that *FMODGMS* is working with it.
+5) Run the demo to verify that *FMODGMS* is working with it.
