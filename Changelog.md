@@ -32,7 +32,7 @@ __FMODGMS Library__
 
 __FMODGMS Test Program (1.4.3)__
 
-- Added functionality to apply and remove a random DSP effect (chorus, distortion, echo, flange, highpass, lowpassm, reverb, tremolo) to any demo.
+- Added functionality to apply and remove a random DSP effect (chorus, distortion, echo, flange, highpass, lowpass, reverb, tremolo) to any demo.
 - Added channel level indicator onto the spectrum visualizer.
 
 v.0.7.0.1 (beta - Windows, Linux)
