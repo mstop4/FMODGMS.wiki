@@ -1,3 +1,40 @@
+v.0.7.1 (beta - Windows)
+-----------------
+
+__FMODGMS Library__
+
+- FMOD Studio API version: 1.08.14
+- Added following DSP effect functions:
+
+    - FMODGMS_Chan_Add_Effect
+    - FMODGMS_Chan_Remove_Effect
+    - FMODGMS_Chan_Get_Level
+    - FMODGMS_Chan_Get_Mute
+    - FMODGMS_Chan_Set_Mute
+    - FMODGMS_Effect_Create
+    - FMODGMS_Effect_Set_Parameter
+    - FMODGMS_Effect_Remove
+    - FMODGMS_Effect_RemoveAll
+    - FMODGMS_Effect_TypeToString
+    - FMODGMS_FFT_Normalize
+
+- Added following DSP effect GML macros:
+
+    - FMODGMS_EFFECT_LOWPASS
+    - FMODGMS_EFFECT_HIGHPASS
+    - FMODGMS_EFFECT_ECHO
+    - FMODGMS_EFFECT_FLANGE
+    - FMODGMS_EFFECT_DISTORTION
+    - FMODGMS_EFFECT_CHORUS
+    - FMODGMS_EFFECT_REVERB
+    - FMODGMS_EFFECT_TREMOLO
+    - FMODGMS_EFFECT_PITCHSHIFT
+
+__FMODGMS Test Program (1.4.3)__
+
+- Added functionality to apply and remove a random DSP effect (chorus, distortion, echo, flange, highpass, lowpassm, reverb, tremolo) to any demo.
+- Added channel level indicator onto the spectrum visualizer.
+
 v.0.7.0.1 (beta - Windows, Linux)
 --------------
 
