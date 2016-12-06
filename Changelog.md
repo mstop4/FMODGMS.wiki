@@ -3,7 +3,7 @@ v.0.7.1 (Windows, Linux)
 
 __FMODGMS Library__
 
-- FMOD Studio API version: 1.08.14
+- FMOD Studio API version: 1.08.15
 - Added following DSP effect functions:
 
     - FMODGMS_Chan_Add_Effect
