@@ -1,4 +1,4 @@
-v.0.7.1 (beta - Windows)
+v.0.7.1 (Windows, Linux)
 -----------------
 
 __FMODGMS Library__
@@ -12,6 +12,7 @@ __FMODGMS Library__
     - FMODGMS_Chan_Get_Mute
     - FMODGMS_Chan_Set_Mute
     - FMODGMS_Effect_Create
+    - FMODGMS_Effect_Get_Parameter
     - FMODGMS_Effect_Set_Parameter
     - FMODGMS_Effect_Remove
     - FMODGMS_Effect_RemoveAll
