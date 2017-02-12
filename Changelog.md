@@ -3,9 +3,7 @@ v.0.8.0 Beta (Windows)
 
 __FMODGMS Library__
 
-Added function that allow you to change the FMOD's output mode (e.g. WASAPI, ASIO, etc.)
-
-- Added following functions:
+- Added functions that allow you to change the FMOD's output mode (e.g. WASAPI, ASIO, etc.)
 
     - FMODGMS_Sys_Get_SpeakerMode
     - FMODGMS_Sys_Set_OutputMode
@@ -36,6 +34,16 @@ Added function that allow you to change the FMOD's output mode (e.g. WASAPI, ASI
     - FMODGMS_OUTPUTTYPE_AUDIO3D
     - FMODGMS_OUTPUTTYPE_ATMOS
     - FMODGMS_OUTPUTTYPE_MAX
+
+- Added functions to change and get the number and size of DSP buffers:
+
+    - FMODGMS_Sys_Set_DSPBufferSize
+    - FMODGMS_Sys_Get_DSPBufferSize
+    - FMODGMS_Sys_Get_NumDSPBuffers
+
+- The function FMODGMS_Sys_Initialize no longer automatically initializes the FFT DSP used by the FMODGMS_FFT_* functions. Instead, FMODGMS_FFT_Init must be called first before using those functions.
+
+- Added FMODGMS_Util_Handshake. This function simply returns the string "FMODGMS is working." when called. It can be used to see if FMODGMS was loaded correctly and is responding.
 
 v.0.7.1 (Windows, Linux)
 -----------------
