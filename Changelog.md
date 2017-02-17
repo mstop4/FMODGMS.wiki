@@ -1,4 +1,4 @@
-v.0.8.0 Beta (Windows, Linux)
+v.0.8.0 (Windows, Linux)
 -----------------
 
 __FMODGMS Library__
