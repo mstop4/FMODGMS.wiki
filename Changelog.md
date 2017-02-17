@@ -3,6 +3,7 @@ v.0.8.0 Beta (Windows)
 
 __FMODGMS Library__
 
+- FMOD Studio API version: 1.09.01
 - Added functions that allow you to change the FMOD's output mode (e.g. WASAPI, ASIO, etc.)
 
     - FMODGMS_Sys_Get_SpeakerMode
