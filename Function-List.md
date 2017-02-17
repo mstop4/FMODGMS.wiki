@@ -1,5 +1,7 @@
 **(Work in progress)**
 
+**Sorry, I haven't been keeping this list up to date, so there are a lot of functions and macros that don't appear on this list. I'll get back to updating this list some time in the future.**
+
 Macros
 ------
 
