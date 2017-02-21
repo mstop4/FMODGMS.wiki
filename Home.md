@@ -8,11 +8,11 @@ Welcome to the FMODGMS wiki!
 
 This is required to run any game made with *GameMaker:Studio*. Currently, there is no way to disable *OpenAL* in favour of using *FMOD Studio* just by itself.
 
-2) Download *FMOD Studio* Programmer’s API and Low Level Programmer API 1.08 for Linux from the [FMOD website](http://www.fmod.org/download/). Extract the contents of the tar file to a folder.
+2) Download *FMOD Studio* Programmer’s API and Low Level Programmer API 1.09 for Linux from the [FMOD website](http://www.fmod.org/download/). Extract the contents of the tar file to a folder.
 
 3) Copy the x86 libraries to /usr/local/lib using the Terminal:
 
-    cd /path/to/fmodstudioapi108XXlinux/api/lowlevel/lib/x86
+    cd /path/to/fmodstudioapi109XXlinux/api/lowlevel/lib/x86
     sudo cp libfmod* /usr/local/lib
 
 4) Add and export the library path:
