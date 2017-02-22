@@ -46,6 +46,14 @@ __FMODGMS Library__
 
 - Added FMODGMS_Util_Handshake. This function simply returns the string "FMODGMS is working." when called. It can be used to see if FMODGMS was loaded correctly and is responding.
 
+__FMODGMS Test Program (1.5.1)__
+
+- Windows: Demo no longer defaults to using ASIO.
+
+__FMODGMS Test Program (1.5.0)__
+
+- Added a label that displays the current output mode.
+
 v.0.7.1 (Windows, Linux)
 -----------------
 
