@@ -10,14 +10,19 @@ This is required to run any game made with *GameMaker:Studio*. Currently, there 
 
 2) Download *FMOD Studio* Programmer’s API and Low Level Programmer API 1.09 for Linux from the [FMOD website](http://www.fmod.org/download/). Extract the contents of the tar file to a folder.
 
-3) Copy the x86 libraries to /usr/local/lib using the Terminal:
+3) *If you have a previous version of FMOD Studio installed*, remove the old libraries typing into the Terminal:
+
+    cd /usr/local/lib/
+    sudo rm libfmod*
+
+4) Copy the x86 libraries to /usr/local/lib:
 
     cd /path/to/fmodstudioapi109XXlinux/api/lowlevel/lib/x86
-    sudo cp libfmod* /usr/local/lib
+    sudo cp -a libfmod* /usr/local/lib
 
-4) Add and export the library path:
+5) Add and export the library path:
 
     LD_LIBRARY_PATH=/usr/local/lib
     export LD_LIBRARY_PATH
 
-5) Run the demo to verify that *FMODGMS* is working with it.
+6) Run the demo to verify that *FMODGMS* is working with it.
