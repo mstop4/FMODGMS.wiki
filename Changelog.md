@@ -49,6 +49,7 @@ __FMODGMS Library__
 __FMODGMS Test Program (1.5.1)__
 
 - Windows: Demo no longer defaults to using ASIO.
+- Fixed inconsistent version numbering
 
 __FMODGMS Test Program (1.5.0)__
 
