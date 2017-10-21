@@ -17,12 +17,11 @@ This is required to run any game made with *GameMaker:Studio*. Currently, there 
 
 4) Copy the x86 libraries to /usr/local/lib:
 
-    cd /path/to/fmodstudioapi109XXlinux/api/lowlevel/lib/x86
+    cd /path/to/fmodstudioapi110XXlinux/api/lowlevel/lib/x86
     sudo cp -a libfmod* /usr/local/lib
 
 5) Add and export the library path:
 
-    LD_LIBRARY_PATH=/usr/local/lib
-    export LD_LIBRARY_PATH
+    export LD_LIBRARY_PATH=/usr/local/lib
 
 6) Run the demo to verify that *FMODGMS* is working with it.
