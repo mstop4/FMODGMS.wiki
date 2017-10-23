@@ -1,3 +1,20 @@
+v.0.9.0 (Windows, Linux)
+-----------------
+
+**FMODGMS Library**
+
+* FMOD Studio API version: 1.10.00
+* Added the following functions:
+    * FMODGMS_Snd_LoadSound_Ext
+    * FMODGMS_Snd_Get_NumChannels
+    * FMODGMS_Snd_Get_BitsPerSample
+    * FMODGMS_Snd_Get_DefaultFrequency
+    * FMODGMS_Snd_ReadData
+    * FMODGMS_Snd_Set_DLS
+    * FMODGMS_Snd_Get_DLS
+    * FMODGMS_Snd_Remove_DLS
+    * FMODGMS_Util_FFT
+
 v.0.8.0 (Windows, Linux)
 -----------------
 
