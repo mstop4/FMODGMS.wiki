@@ -1,3 +1,11 @@
+v.0.9.1 (Windows, Linux)
+-----------------
+
+**FMODGMS Library**
+
+* Changed vectors to maps so that sound/channel/effect IDs don't change as you unload them (thanks [rissole](https://github.com/rissole))
+
+
 v.0.9.0 (Windows, Linux)
 -----------------
 
