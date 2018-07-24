@@ -5,8 +5,8 @@ __FMODGMS Library__
 
 * FMOD Studio API version: 1.10.07
 
-* Added macOS support (thanks [Grix](https://github.com/Grix))
-* macOS extension no longer requires FMOD dylibs to be installed globally in /usr/local/lib in order to function.
+* Added GMS2 macOS support (thanks [Grix](https://github.com/Grix)). Currently only works with YYC. 
+* macOS and Ubuntu extensions no longer require FMOD dylibs/.so libraries to be installed globally in /usr/local/lib in order to function.
 
 v.0.9.1 (Windows, Linux)
 -----------------
