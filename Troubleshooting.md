@@ -1,4 +1,4 @@
-### I followed the [Ubuntu setup instructions](https://github.com/mstop4/FMODGMS/wiki#how-to-get-a-game-using-fmodgms-running-on-ubuntu) and the demo still won't run!
+### I followed the [Ubuntu setup instructions](https://github.com/mstop4/FMODGMS/wiki#how-to-get-a-game-using-fmodgms-running-on-ubuntu) and the demo still won't run! (applies to v.0.9.1 or older)
 
 The demo was compiled with the Ubuntu YYC export module, so you probably need to install libcurl3 as well on your machine:
 
